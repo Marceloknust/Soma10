@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Soma 10</string>
+    
+    <!-- Menu Principal -->
+    <string name="menu_play">Jogar</string>
+    <string name="menu_daily_challenge">Desafio Diário</string>
+    <string name="menu_shop">Loja</string>
+    <string name="menu_settings">Configurações</string>
+    <string name="menu_high_score">Recorde: %1$d</string>
+    
+    <!-- Jogo -->
+    <string name="game_score">Pontuação: %1$d</string>
+    <string name="game_coins">Moedas: %1$d</string>
+    <string name="game_hints">Dicas: %1$d</string>
+    <string name="game_combo">Combo x%1$.1f</string>
+    <string name="game_hint_button">Dica</string>
+    <string name="game_restart_button">Reiniciar</string>
+    <string name="game_add_row">Adicionar Linha</string>
+    
+    <!-- Resultados -->
+    <string name="result_title">Fim de Jogo!</string>
+    <string name="result_final_score">Pontuação Final: %1$d</string>
+    <string name="result_coins_earned">Moedas Ganhas: %1$d</string>
+    <string name="result_new_record">Novo Recorde!</string>
+    <string name="result_play_again">Jogar Novamente</string>
+    <string name="result_menu">Menu</string>
+    
+    <!-- Mensagens -->
+    <string name="msg_invalid_combination">Combinação inválida!</string>
+    <string name="msg_no_hints">Sem dicas disponíveis!</string>
+    <string name="msg_no_moves">Sem movimentos! Adicionando nova linha…</string>
+    <string name="msg_great_combo">Ótimo combo!</string>
+    
+    <!-- Acessibilidade -->
+    <string name="cd_cell_number">Número %1$d</string>
+    <string name="cd_selected_cell">Célula selecionada</string>
+    <string name="cd_hint_cell">Célula sugerida</string>
+</resources>
